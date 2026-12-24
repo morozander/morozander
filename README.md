@@ -6,6 +6,10 @@ Senior Full-stack Engineer · I fix, secure, and ship AI-built apps
 
 I've been building fast, scalable web apps (SPA/SSR) with React, Next.js, TypeScript and Node.js for 8+ years. My engineering career started in aerospace: 4 years as an aircraft process engineer taught me systems thinking and root-cause analysis, which I now apply to web architecture and agentic AI workflows. I'm an AWS Certified Developer and a Claude Certified Developer.
 
+> 🔐 **Featured project: [AI App Security Checklist](https://github.com/morozander/ai-app-security-checklist)**: 60+ pre-launch security checks for apps built with Cursor, Claude Code, Lovable and v0, each rated by risk, plus a prompt for your coding agent. Free and open source.
+>
+> <a href="https://github.com/morozander/ai-app-security-checklist"><img src="https://img.shields.io/github/stars/morozander/ai-app-security-checklist?style=for-the-badge&logo=github&color=0891b2&labelColor=1c1917" alt="GitHub stars" /></a>
+
 * 🌍  Based in Zaporizhzhia, Ukraine, working remotely
 * 🚀  Freelancing right now: [hire me on Upwork](https://www.upwork.com/freelancers/~01d622d41a28d89c69) or reach me directly at [mopoz07@gmail.com](mailto:mopoz07@gmail.com)
 * 🔍  Pre-launch code and security reviews of apps built with Cursor and Claude Code
