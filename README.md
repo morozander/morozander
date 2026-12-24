@@ -7,12 +7,12 @@ Senior Full-stack Engineer · I fix, secure, and ship AI-built apps
 I've been building fast, scalable web apps (SPA/SSR) with React, Next.js, TypeScript and Node.js for 8+ years. My engineering career started in aerospace: 4 years as an aircraft process engineer taught me systems thinking and root-cause analysis, which I now apply to web architecture and agentic AI workflows. I'm an AWS Certified Developer and a Claude Certified Developer.
 
 * 🌍  Based in Zaporizhzhia, Ukraine, working remotely
-* 🚀  Freelancing right now: [hire me on Upwork](https://www.upwork.com/freelancers/~01d622d41a28d89c69)
+* 🚀  Freelancing right now: [hire me on Upwork](https://www.upwork.com/freelancers/~01d622d41a28d89c69) or reach me directly at [mopoz07@gmail.com](mailto:mopoz07@gmail.com)
 * 🔍  Pre-launch code and security reviews of apps built with Cursor and Claude Code
 * 🛠️  Fixing and finishing AI-built apps: bugs, performance, auth, deployment
 * 🤖  Adding LLM features and agent workflows to existing products, with cost limits and evals
 * 🧭  Taking over Next.js and NestJS codebases and making them stable
-* ✉️  Contact me at [mopoz07@gmail.com](mailto:mopoz07@gmail.com) or via [my links](https://morozander.github.io/oleksandr_morozov/production/index.html)
+* 🔗  All my links: [morozander.github.io](https://morozander.github.io/oleksandr_morozov/production/index.html)
 
 ### Connect
 
